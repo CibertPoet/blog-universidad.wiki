@@ -5,5 +5,5 @@ uso de https://imgur.com/ para captura de pantallas rapida y subir a git -das la
 imagen de prueba
  https://imgur.com/a/vNngH
 
-dirigite a foto
-![prueba](https://imgur.com/a/vNngH)
+dirigite a foto 
+ ![prueba](https://imgur.com/a/vNngH)
